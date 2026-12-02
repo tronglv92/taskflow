@@ -1,6 +1,6 @@
 # TaskFlow Merge Practice
 
-Tagline: TaskFlow helps teams get work done.
+Tagline: TaskFlow - fast, focused task management.
 
 ## Notes
 

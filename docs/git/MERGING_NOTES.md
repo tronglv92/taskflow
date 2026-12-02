@@ -1,6 +1,6 @@
 # TaskFlow Merge Practice
 
-Tagline: TaskFlow helps teams get work done.
+Tagline: TaskFlow - task management built for teams.
 
 ## Notes
 
